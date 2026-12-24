@@ -1,0 +1,5 @@
+resources:
+  - app.yaml
+images:
+  - name: ghcr.io/da-max/website
+    newTag: "v3.1.4"
