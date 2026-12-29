@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://github.com/da-max/gitops.git
     targetRevision: main
-    path: apps/website
+    path: apps/website/overlays/prod
   destination:
     server: https://kubernetes.default.svc
     namespace: website

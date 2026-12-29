@@ -1,0 +1,14 @@
+resources:
+  - ../../base
+images:
+  - name: ghcr.io/da-max/website
+    newTag: "latest"
+patches:
+  - target: { kind: Ingress, name: website }
+    patch: |-
+      - op: replace
+        path: /spec/rules/0/host
+        value: dev.fedabian.fr
+      - op: replace
+        path: /spec/tls/0/hosts/0
+        value: dev.fedabian.fr
