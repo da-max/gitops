@@ -1,14 +1,19 @@
 resources:
-  - ../../base
+- ../../base
 images:
-  - name: ghcr.io/da-max/website
-    newTag: "latest"
+- {}
+- name: ghcr.io/da-max/website
+  newTag: latest
 patches:
-  - target: { kind: Ingress, name: website }
-    patch: |-
-      - op: replace
-        path: /spec/rules/0/host
-        value: dev.fedabian.fr
-      - op: replace
-        path: /spec/tls/0/hosts/0
-        value: dev.fedabian.fr
+- patch: |-
+    - op: replace
+      path: /spec/rules/0/host
+      value: dev.fedabian.fr
+    - op: replace
+      path: /spec/tls/0/hosts/0
+      value: dev.fedabian.fr
+  target:
+    kind: Ingress
+    name: website
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
