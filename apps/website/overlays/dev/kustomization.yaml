@@ -3,7 +3,8 @@ resources:
 images:
 - {}
 - name: ghcr.io/da-max/website
-  newTag: latest
+  newName: ghcr.io/da-max/website
+  newTag: 3df1a4d9953befcfd27338b18f2443d9cbeb43e6
 patches:
 - patch: |-
     - op: replace
