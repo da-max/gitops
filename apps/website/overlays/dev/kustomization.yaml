@@ -4,7 +4,7 @@ images:
 - {}
 - name: ghcr.io/da-max/website
   newName: ghcr.io/da-max/website
-  newTag: fb733e8786303a1ca7581349221fdc65a9e2c2e9
+  newTag: a4ebe038108118d26c061f73cdd97d73807549b2
 patches:
 - patch: |-
     - op: replace
